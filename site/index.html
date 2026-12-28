@@ -256,6 +256,7 @@ input, select, textarea {
 }
 textarea { min-height: 110px; resize: vertical; }
 .form-msg { font-size: 0.95rem; padding: 12px 14px; border-radius: 10px; background: color-mix(in srgb, var(--ok) 15%, transparent); }
+.form-note { font-size: 0.85rem; color: var(--muted); margin: 0; }
 .form-msg.err { background: color-mix(in srgb, var(--ochre) 22%, transparent); }
 .hp { position: absolute; left: -9999px; }
 
@@ -548,6 +549,7 @@ footer.site a { color: var(--muted); }
         <label for="f-msg">Votre besoin <small>(facultatif)</small><textarea id="f-msg" name="message" placeholder="Ex. : je rate beaucoup d'appels le matin quand je suis avec un client."></textarea></label>
         <button class="btn btn-primary" type="submit">Être rappelé</button>
         <p class="form-msg" id="form-msg" role="status" hidden></p>
+        <p class="form-note">Vos informations servent uniquement à vous rappeler. <a href="confidentialite.html">Vos données et vos droits</a></p>
       </form>
     </div>
   </section>
@@ -565,7 +567,7 @@ footer.site a { color: var(--muted); }
   </div>
   <div class="wrap">
     <span class="footer-brand"><img src="assets/logo/icone-ciao.svg" alt="" width="24" height="24">© 2026 Ciao Administratif · Assistance administrative pour les artisans</span>
-    <a href="mentions-legales.html">Mentions légales</a>
+    <span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Confidentialité</a></span>
   </div>
 </footer>
 
